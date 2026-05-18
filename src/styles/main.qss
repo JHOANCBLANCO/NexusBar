@@ -1,0 +1,179 @@
+/* Global */
+QWidget {
+    background-color: #0f172a;
+    color: #f1f5f9;
+    font-family: "Segoe UI", "Arial";
+    font-size: 11pt;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    border: none;
+    background: #1e293b;
+    width: 10px;
+    margin: 0px 0px 0px 0px;
+}
+QScrollBar::handle:vertical {
+    background: #475569;
+    min-height: 20px;
+    border-radius: 5px;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    background: none;
+}
+
+/* Labels */
+QLabel {
+    color: #f1f5f9;
+}
+QLabel#Header {
+    font-size: 18pt;
+    font-weight: bold;
+    color: #d4af37;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #334155;
+    color: #f1f5f9;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: bold;
+    border: none;
+}
+QPushButton:hover {
+    background-color: #475569;
+}
+QPushButton:pressed {
+    background-color: #1e293b;
+}
+
+/* Primary Action Buttons */
+QPushButton#PrimaryButton {
+    background-color: #d4af37;
+    color: #0f172a;
+}
+QPushButton#PrimaryButton:hover {
+    background-color: #b49228;
+}
+
+/* Success Buttons */
+QPushButton#SuccessButton {
+    background-color: #27ae60;
+    color: #ffffff;
+}
+QPushButton#SuccessButton:hover {
+    background-color: #2ecc71;
+}
+
+/* Danger Buttons */
+QPushButton#DangerButton {
+    background-color: #e74c3c;
+    color: #ffffff;
+}
+QPushButton#DangerButton:hover {
+    background-color: #c0392b;
+}
+
+/* Sidebar Buttons */
+QPushButton#SidebarButton {
+    text-align: left;
+    padding-left: 20px;
+    background-color: transparent;
+    border: none;
+    border-radius: 8px;
+    color: #f1f5f9;
+}
+QPushButton#SidebarButton:hover {
+    background-color: #1e293b;
+}
+QPushButton#SidebarButton:checked {
+    background-color: transparent;
+    color: #d4af37;
+    font-weight: bold;
+    border: none;
+    border-right: 4px solid #f1f5f9;
+}
+
+/* Inputs */
+QLineEdit, QTimeEdit, QDateEdit, QSpinBox, QDoubleSpinBox {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 10px;
+    color: #f1f5f9;
+    font-size: 11pt;
+    min-height: 25px; /* Ensure sufficient height */
+}
+QLineEdit:focus, QTimeEdit:focus, QDateEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus {
+    border: 1px solid #d4af37;
+    background-color: #0f172a;
+}
+
+/* Hide Arrows (Spinners) globally */
+QSpinBox::up-button, QDoubleSpinBox::up-button,
+QSpinBox::down-button, QDoubleSpinBox::down-button {
+    width: 0px;
+    height: 0px;
+    border: none;
+    background: transparent;
+}
+
+/* ComboBox */
+QComboBox {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 11pt;
+}
+QComboBox::drop-down {
+    border: none;
+}
+
+/* Tables (TreeWidget) */
+QTreeWidget {
+    background-color: #1e293b;
+    border: none;
+    border-radius: 8px;
+    alternate-background-color: #0f172a;
+}
+QHeaderView::section {
+    background-color: #334155;
+    color: #f1f5f9;
+    padding: 8px;
+    border: none;
+    font-weight: bold;
+}
+QTreeWidget::item {
+    padding: 6px;
+}
+QTreeWidget::item:selected {
+    background-color: #3b8ed0;
+}
+
+/* Cards (Frames) */
+QFrame#Card {
+    background-color: transparent; /* Remove blue background */
+    border: 1px solid #334155;   /* Subtle border */
+    border-radius: 12px;
+}
+
+/* Custom Input Variants */
+QLineEdit#SearchInput {
+    padding: 10px; font-size: 14pt; background-color: #0f172a; 
+    border: 2px solid #334155; border-radius: 8px; color: white;
+}
+QLineEdit#SearchInput:focus { border: 2px solid #d4af37; }
+
+QLineEdit#FormInput, QSpinBox#FormInput { 
+    padding: 10px; font-size: 12pt; background-color: #1e293b; 
+    border: 1px solid #475569; border-radius: 6px; color: white;
+}
+QLineEdit#FormInput:focus, QSpinBox#FormInput:focus { border: 1px solid #d4af37; }
+QLineEdit#FormInput:disabled { background-color: #334155; color: #94a3b8; }
+
+QLineEdit#PriceInput {
+    min-height: 50px; font-size: 22pt; font-weight: bold; color: #27ae60; 
+    background-color: #0f172a; border: 2px solid #27ae60; border-radius: 8px; padding: 5px;
+}

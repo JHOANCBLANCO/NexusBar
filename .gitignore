@@ -1,0 +1,22 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compilados de PyInstaller / Inno Setup
+build/
+dist/
+InnoOutput/
+*.spec
+*.exe
+
+# Bases de datos y configuraciones locales
+*.db
+*.sqlite3
+.machine_id
+license.key
